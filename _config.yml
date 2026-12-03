@@ -1,0 +1,12 @@
+# SUDOKU 3D: PUZZLE LOUNGE – web sayfaları (GitHub Pages / Jekyll). Genelde YALNIZ BU DOSYAYI düzenlemeniz yeterli:
+#   eposta     : oyuncuların yazacağı, herkese açık iletişim adresi
+#   gelistirici: mağazada görünen geliştirici adı
+#   guncelleme : gizlilik politikasının son güncelleme tarihi (metni değiştirdiğinizde güncelleyin)
+#   appstore   : oyun yayınlanınca App Store adresi (boşken sayfada "Yakında" yazar)
+title: "Sudoku 3D: Puzzle Lounge"
+eposta: "rehakitapci@gmail.com"
+gelistirici: "Reha Kitapçı"
+guncelleme: "03.12.2026"
+lang: tr
+markdown: kramdown
+appstore: ""
